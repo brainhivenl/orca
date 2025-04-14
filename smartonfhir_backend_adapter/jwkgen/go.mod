@@ -1,6 +1,7 @@
 module github.com/SanteonNL/orca/smartonfhir_backend_adapter/jwkgen
 
 go 1.22.2
+toolchain go1.24.1
 
 require (
 	github.com/google/uuid v1.6.0
@@ -16,6 +17,6 @@ require (
 	github.com/lestrrat-go/iter v1.0.2 // indirect
 	github.com/lestrrat-go/option v1.0.1 // indirect
 	github.com/segmentio/asm v1.2.0 // indirect
-	golang.org/x/crypto v0.21.0 // indirect
-	golang.org/x/sys v0.18.0 // indirect
+	golang.org/x/crypto v0.35.0 // indirect
+	golang.org/x/sys v0.30.0 // indirect
 )
